@@ -31,9 +31,9 @@ jobs:
           mkdir -p _site
           rsync -a --exclude '.git' --exclude '.github' --exclude 'README.md' --exclude 'LEIA-ME-CLAUDE-DESEMPENHO.md' ./ _site/
       - name: Enviar o pacote do site
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: _site
       - name: Publicar
         id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
